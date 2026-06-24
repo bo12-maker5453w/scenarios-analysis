@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1330" viewBox="0 0 1000 1330">
+  <defs>
+    <style>
+      .title { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; font-size: 25px; font-weight: 700; fill: #fff; }
+      .h2 { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #222; }
+      .txt { font-family: "Microsoft YaHei", "SimSun", Arial, sans-serif; font-size: 18px; fill: #222; }
+      .small { font-family: "Microsoft YaHei", "SimSun", Arial, sans-serif; font-size: 16px; fill: #222; }
+      .barText { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #fff; }
+      .outer { fill: #ffffff; stroke: #2d4968; stroke-width: 1.6; }
+      .box { fill: #f7f7f7; stroke: #333; stroke-width: 1.2; }
+      .dash { fill: #fff; stroke: #555; stroke-width: 1; stroke-dasharray: 4 3; }
+      .arrow { stroke: #222; stroke-width: 1.6; fill: none; marker-end: url(#arrowhead); }
+      .thinArrow { stroke: #222; stroke-width: 1.2; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#222"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas border -->
+  <rect x="20" y="20" width="960" height="1290" fill="#fff" stroke="#1f3d5a" stroke-width="1.5"/>
+
+  <!-- Layer 1 -->
+  <rect x="20" y="20" width="960" height="42" fill="#074963"/>
+  <text x="500" y="48" text-anchor="middle" class="barText">交叉口多车交互行为解析与强度量化问题定义</text>
+  <rect x="40" y="76" width="920" height="178" class="outer"/>
+
+  <rect x="70" y="92" width="400" height="42" class="box"/>
+  <text x="270" y="120" text-anchor="middle" class="h2">交叉口车辆交互特征分析</text>
+  <rect x="82" y="148" width="376" height="32" class="dash"/>
+  <text x="270" y="170" text-anchor="middle" class="small">非对称性博弈分析</text>
+  <rect x="82" y="190" width="376" height="32" class="dash"/>
+  <text x="270" y="212" text-anchor="middle" class="small">主车中心建模框架确立</text>
+
+  <rect x="530" y="92" width="400" height="42" class="box"/>
+  <text x="730" y="120" text-anchor="middle" class="h2">研究问题拆解与目标设计</text>
+  <rect x="542" y="142" width="376" height="28" class="dash"/>
+  <text x="730" y="162" text-anchor="middle" class="small">主车确定性时空可达集求解</text>
+  <rect x="542" y="178" width="376" height="28" class="dash"/>
+  <text x="730" y="198" text-anchor="middle" class="small">周围车辆概率轨迹预测</text>
+  <rect x="542" y="214" width="376" height="28" class="dash"/>
+  <text x="730" y="234" text-anchor="middle" class="small">多车交互强度非对称量化评估</text>
+  <path d="M470 113 H530" class="thinArrow"/>
+
+  <!-- Layer 2 -->
+  <path d="M500 254 V288" class="arrow"/>
+  <rect x="20" y="288" width="960" height="42" fill="#5b5598"/>
+  <text x="500" y="316" text-anchor="middle" class="barText">交叉口多车交互场景解析与实验场景库构建</text>
+  <rect x="40" y="344" width="920" height="190" class="outer"/>
+
+  <rect x="70" y="364" width="260" height="42" class="box"/>
+  <text x="200" y="392" text-anchor="middle" class="h2">CommonRoad 场景解析</text>
+  <rect x="82" y="412" width="236" height="26" class="dash"/>
+  <text x="200" y="431" text-anchor="middle" class="small">静态路网解析</text>
+  <rect x="82" y="444" width="236" height="26" class="dash"/>
+  <text x="200" y="463" text-anchor="middle" class="small">动态障碍物解析</text>
+  <rect x="82" y="476" width="236" height="26" class="dash"/>
+  <text x="200" y="495" text-anchor="middle" class="small">主车规划任务解析</text>
+
+  <rect x="370" y="364" width="560" height="42" class="box"/>
+  <text x="650" y="392" text-anchor="middle" class="h2">实验场景库构建</text>
+  <rect x="440" y="420" width="420" height="34" class="dash"/>
+  <text x="650" y="443" text-anchor="middle" class="small">多源场景数据整理</text>
+  <rect x="384" y="476" width="150" height="28" class="dash"/>
+  <text x="459" y="496" text-anchor="middle" class="small">scenario-factory</text>
+  <rect x="548" y="476" width="104" height="28" class="dash"/>
+  <text x="600" y="496" text-anchor="middle" class="small">SUMO</text>
+  <rect x="666" y="476" width="104" height="28" class="dash"/>
+  <text x="718" y="496" text-anchor="middle" class="small">NGSIM</text>
+  <rect x="784" y="476" width="132" height="28" class="dash"/>
+  <text x="850" y="496" text-anchor="middle" class="small">hand-crafted</text>
+  <path d="M330 385 H370" class="thinArrow"/>
+
+  <!-- Layer 3 -->
+  <path d="M500 534 V568" class="arrow"/>
+  <rect x="20" y="568" width="960" height="42" fill="#b04686"/>
+  <text x="500" y="596" text-anchor="middle" class="barText">交互主体未来运动演化表征</text>
+
+  <rect x="40" y="626" width="440" height="256" class="outer"/>
+  <rect x="60" y="646" width="400" height="42" class="box"/>
+  <text x="260" y="674" text-anchor="middle" class="h2">主车确定性时空可达集求解</text>
+  <rect x="82" y="706" width="356" height="36" class="dash"/>
+  <text x="260" y="730" text-anchor="middle" class="small">车辆运动学约束建模</text>
+  <rect x="82" y="756" width="356" height="36" class="dash"/>
+  <text x="260" y="780" text-anchor="middle" class="small">路线级 Lanelet 约束提取</text>
+  <rect x="82" y="806" width="356" height="36" class="dash"/>
+  <text x="260" y="830" text-anchor="middle" class="small">可达集多边形化表达</text>
+
+  <rect x="520" y="626" width="440" height="256" class="outer"/>
+  <rect x="540" y="646" width="400" height="42" class="box"/>
+  <text x="740" y="674" text-anchor="middle" class="h2">周围车辆概率轨迹预测</text>
+  <rect x="562" y="706" width="356" height="36" class="dash"/>
+  <text x="740" y="730" text-anchor="middle" class="small">历史轨迹特征编码</text>
+  <rect x="562" y="756" width="356" height="36" class="dash"/>
+  <text x="740" y="780" text-anchor="middle" class="small">邻车交互信息提取</text>
+  <rect x="562" y="806" width="356" height="36" class="dash"/>
+  <text x="740" y="830" text-anchor="middle" class="small">二维高斯概率分布输出</text>
+
+  <!-- Layer 4 -->
+  <path d="M260 882 V916" class="arrow"/>
+  <path d="M740 882 V916" class="arrow"/>
+  <rect x="20" y="916" width="960" height="42" fill="#e65b5b"/>
+  <text x="500" y="944" text-anchor="middle" class="barText">多车交互强度非对称量化方法</text>
+  <rect x="40" y="974" width="920" height="154" class="outer"/>
+
+  <rect x="70" y="998" width="250" height="42" class="box"/>
+  <text x="195" y="1026" text-anchor="middle" class="h2">时空对齐</text>
+  <rect x="82" y="1056" width="226" height="34" class="dash"/>
+  <text x="195" y="1079" text-anchor="middle" class="small">可达区域与概率分布统一</text>
+
+  <rect x="375" y="998" width="250" height="42" class="box"/>
+  <text x="500" y="1026" text-anchor="middle" class="h2">单车瞬时交互强度计算</text>
+  <rect x="387" y="1056" width="226" height="34" class="dash"/>
+  <text x="500" y="1079" text-anchor="middle" class="small">空间重叠强度与相对逼近权重</text>
+
+  <rect x="680" y="998" width="250" height="42" class="box"/>
+  <text x="805" y="1026" text-anchor="middle" class="h2">空间聚合与时间折扣累积</text>
+  <rect x="692" y="1056" width="226" height="34" class="dash"/>
+  <text x="805" y="1079" text-anchor="middle" class="small">多车累加与时间折扣累积</text>
+  <path d="M320 1019 H375" class="thinArrow"/>
+  <path d="M625 1019 H680" class="thinArrow"/>
+
+  <!-- Layer 5 -->
+  <path d="M500 1128 V1162" class="arrow"/>
+  <rect x="20" y="1162" width="960" height="42" fill="#f49b00"/>
+  <text x="500" y="1190" text-anchor="middle" class="barText">交互强度量化结果与有效性验证</text>
+  <rect x="40" y="1218" width="920" height="64" class="outer"/>
+
+  <rect x="70" y="1234" width="270" height="32" class="box"/>
+  <text x="205" y="1256" text-anchor="middle" class="small">交互强度排序与典型场景解析</text>
+  <rect x="365" y="1234" width="270" height="32" class="box"/>
+  <text x="500" y="1256" text-anchor="middle" class="small">IDM规划器响应关联验证</text>
+  <rect x="660" y="1234" width="270" height="32" class="box"/>
+  <text x="795" y="1256" text-anchor="middle" class="small">TIT基线指标对比验证</text>
+</svg>

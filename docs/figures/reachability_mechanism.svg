@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
+  <defs>
+    <style>
+      .bar { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; font-size: 24px; font-weight: 700; fill: #fff; }
+      .title { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #12284c; }
+      .small { font-family: "Microsoft YaHei", "SimSun", Arial, sans-serif; font-size: 17px; fill: #1f2f46; }
+      .panel { fill: #fff; stroke: #2f4b7c; stroke-width: 1.9; stroke-dasharray: 7 7; }
+      .stageGrey { fill: #304d80; }
+      .stageBlue { fill: #d7e6f5; }
+      .box { fill: #ffffff; stroke: #263f68; stroke-width: 1.7; rx: 8; }
+      .softBlue { fill: #eef5fb; stroke: #5a8fc5; stroke-width: 1.6; rx: 8; }
+      .softGreen { fill: #f8fbff; stroke: #7da4cf; stroke-width: 1.5; rx: 8; }
+      .softOrange { fill: #f8fbff; stroke: #7da4cf; stroke-width: 1.5; rx: 8; }
+      .softPurple { fill: #f3f0ff; stroke: #8067c7; stroke-width: 1.6; rx: 8; }
+      .softTeal { fill: #ecfbf8; stroke: #45a99a; stroke-width: 1.6; rx: 8; }
+      .dataLine { stroke: #2f6fa7; stroke-width: 4; fill: none; marker-end: url(#arrowBlue); }
+      .blockArrowInput { fill: #9dc7e8; stroke: #2f4b7c; stroke-width: 1.6; }
+      .blockArrowOutput { fill: #9dc7e8; stroke: #2f4b7c; stroke-width: 1.6; }
+      .arrow { stroke: #2f4b7c; stroke-width: 1.8; fill: none; marker-end: url(#arrow); }
+      .dashArrow { stroke: #2f4b7c; stroke-width: 1.5; fill: none; stroke-dasharray: 5 5; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#2f4b7c"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto">
+      <path d="M0,0 L12,5 L0,10 Z" fill="#2f6fa7"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="760" fill="#fff"/>
+
+  <!-- 输入 -->
+  <rect x="60" y="40" width="420" height="220" class="panel"/>
+  <rect x="60" y="10" width="420" height="38" class="stageGrey"/>
+  <text x="270" y="36" text-anchor="middle" class="bar">输入</text>
+
+  <rect x="92" y="78" width="356" height="70" class="box"/>
+  <text x="270" y="120" text-anchor="middle" class="title">CommonRoad XML 场景输入</text>
+  <rect x="120" y="178" width="140" height="52" class="softOrange"/>
+  <text x="190" y="210" text-anchor="middle" class="small">静态路网</text>
+  <rect x="280" y="178" width="140" height="52" class="softOrange"/>
+  <text x="350" y="210" text-anchor="middle" class="small">动态障碍物</text>
+
+  <!-- 输出 -->
+  <rect x="620" y="40" width="420" height="220" class="panel"/>
+  <rect x="620" y="10" width="420" height="38" class="stageGrey"/>
+  <text x="830" y="36" text-anchor="middle" class="bar">输出</text>
+
+  <rect x="652" y="78" width="356" height="70" class="box"/>
+  <text x="830" y="120" text-anchor="middle" class="title">主车时空可达管输出</text>
+  <rect x="760" y="178" width="140" height="52" class="softGreen"/>
+  <text x="830" y="210" text-anchor="middle" class="small">多边形集合</text>
+
+  <!-- 输入输出与主流程连接 -->
+  <path d="M258 260 H282 V302 H296 L270 325 L244 302 H258 Z" class="blockArrowInput"/>
+  <path d="M818 325 H842 V283 H856 L830 260 L804 283 H818 Z" class="blockArrowOutput"/>
+
+  <!-- 主流程 -->
+  <rect x="60" y="325" width="980" height="350" class="panel"/>
+  <rect x="60" y="325" width="980" height="42" class="stageGrey"/>
+  <text x="550" y="354" text-anchor="middle" class="bar">主车时空可达集求解流程</text>
+
+  <rect x="92" y="405" width="205" height="225" class="softBlue"/>
+  <text x="194.5" y="435" text-anchor="middle" class="title">任务初始化</text>
+  <rect x="114.5" y="492" width="160" height="62" class="box"/>
+  <text x="194.5" y="517" text-anchor="middle" class="small">Planning Problem</text>
+  <text x="194.5" y="542" text-anchor="middle" class="small">初始状态提取</text>
+
+  <rect x="329" y="405" width="205" height="225" class="softBlue"/>
+  <text x="431.5" y="435" text-anchor="middle" class="title">约束构建</text>
+  <rect x="351.5" y="452" width="160" height="54" class="box"/>
+  <text x="431.5" y="485" text-anchor="middle" class="small">车辆动力学参数配置</text>
+  <rect x="351.5" y="542" width="160" height="62" class="box"/>
+  <text x="431.5" y="567" text-anchor="middle" class="small">RoutePlanner</text>
+  <text x="431.5" y="592" text-anchor="middle" class="small">路线 Lanelet 过滤</text>
+
+  <rect x="566" y="405" width="205" height="225" class="softBlue"/>
+  <text x="668.5" y="435" text-anchor="middle" class="title">可达集计算</text>
+  <rect x="578.5" y="492" width="180" height="62" class="box"/>
+  <text x="668.5" y="517" text-anchor="middle" class="small">ReachableSetInterface</text>
+  <text x="668.5" y="542" text-anchor="middle" class="small">可达集计算</text>
+
+  <rect x="803" y="405" width="205" height="225" class="softBlue"/>
+  <text x="905.5" y="435" text-anchor="middle" class="title">结果表达</text>
+  <rect x="825.5" y="492" width="160" height="62" class="box"/>
+  <text x="905.5" y="517" text-anchor="middle" class="small">可达节点</text>
+  <text x="905.5" y="542" text-anchor="middle" class="small">多边形提取</text>
+
+  <!-- 模块间链路 -->
+  <path d="M297 527 H329" class="arrow"/>
+  <path d="M534 527 H566" class="arrow"/>
+  <path d="M771 527 H803" class="arrow"/>
+</svg>

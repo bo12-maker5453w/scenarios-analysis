@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated project artifacts
+outputs/
+*.log
+
+# Local Wale-Net training/evaluation data
+wale_net/data/
+wale_net/tmp/
+wale_net/logs/*
+!wale_net/logs/README.md
+
+# Build artifacts
+build/
+dist/

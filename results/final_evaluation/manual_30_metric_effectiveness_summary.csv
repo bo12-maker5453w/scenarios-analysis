@@ -1,0 +1,2 @@
+﻿scenario_count,cv_tit_success_count,cv_tit_failed_count,failure_count,success_count,ttc_threshold,spearman_interaction_failure,auc_by_interaction,spearman_cv_tit_failure,auc_by_cv_tit,mean_interaction_success,mean_interaction_failure,mean_cv_tit_success,mean_cv_tit_failure
+30,30,0,8,22,4.0,0.38318378214768056,0.75,0.3483488928615278,0.7272727272727273,0.7945802769545455,1.321005938875,4.961518773323987,6.598349015137885
